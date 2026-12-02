@@ -33,3 +33,14 @@ int print_string(va_list ap)
 	}
 	return (length);
 }
+
+/**
+* print_percent - Prints a percent character.
+* @ap: Arguments list.
+* Return: Always 1 because prints one character.
+*/
+int print_percent(__attribute__((unused))va_list ap)
+{
+	_putchar('%');
+	return (1);
+}
