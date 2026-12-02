@@ -10,6 +10,7 @@ int (*choose_printf_function(char c))(va_list)
 {
 	pf pfunctions[] = {
 		{'c', print_char},
+		{'s', print_string},
 		{0, NULL},
 	};
 	int index_struct = 0;
