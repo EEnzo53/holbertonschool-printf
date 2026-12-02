@@ -24,7 +24,7 @@ int print_string(va_list ap)
 	int length = 0;
 
 	if (string == NULL)
-		return (length);
+		string = "(null)";
 	while (*string)
 	{
 		length++;
