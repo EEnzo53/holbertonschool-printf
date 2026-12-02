@@ -1,4 +1,4 @@
-#include "printf.h"
+#include "main.h"
 
 /**
 * choose_printf_function - chooses the right printing function
