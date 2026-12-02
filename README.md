@@ -123,7 +123,7 @@ INT_MAX and INT_MIN are managed by converting the value into an unsigned int
 - `format` = `NULL` return `-1`.
 - `%` followed by an unknow specifier: the text is printed as is.
 - `%` at the end of the string: returns `-1`.
-- if `string` = NULL, it return (nul)
+- if `string` = NULL, it return (null)
 
 ## Requirements and contraints
 - Betty style :(
