@@ -1,4 +1,4 @@
-#include "printf.h"
+#include "main.h"
 
 /**
 * _printf - Displays format to output based on a data type.
