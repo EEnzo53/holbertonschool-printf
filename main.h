@@ -22,5 +22,6 @@ int _printf(const char *format, ...);
 int (*choose_printf_function(char c))(va_list);
 int _putchar(char c);
 int print_string(va_list ap);
+int print_percent(va_list ap __attribute__((unused)));
 
 #endif
