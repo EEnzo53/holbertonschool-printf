@@ -27,8 +27,7 @@ int _printf(const char *format, ...)
 		{
 			if (format[iformat + 1] == '\0')
 			{
-				_putchar('%');
-				count++;
+				return (-1);
 			}
 			func = choose_printf_function(format[iformat + 1]);
 			if (func != NULL)
