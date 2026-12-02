@@ -7,9 +7,10 @@ _printf is a function that print a given sentence with specifier (%d, %s, %%) in
 
 ## Prototype
 
-'''c
+```
 int _printf(const char *format, ...);
-'''
+
+```
 
 - 'format' : charactere string with brut text and/or specifier.
 -  Return: Number of character print or -1 if it fail.
